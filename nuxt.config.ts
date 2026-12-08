@@ -1,7 +1,9 @@
+import tailwindcss from '@tailwindcss/vite'
+
 export default defineNuxtConfig({
   modules: [
     '@nuxt/eslint',
-    '@nuxt/ui',
+    '@ui-sdk/vue',
     '@vueuse/nuxt',
   ],
 
@@ -15,7 +17,13 @@ export default defineNuxtConfig({
     typescriptPlugin: true,
   },
 
-  compatibilityDate: '2025-05-01',
+  compatibilityDate: '2026-12-08',
+
+  vite: {
+    plugins: [
+      tailwindcss(),
+    ],
+  },
 
   eslint: {
     config: {
@@ -23,12 +31,6 @@ export default defineNuxtConfig({
       nuxt: {
         sortConfigKeys: true,
       },
-    },
-  },
-
-  icon: {
-    clientBundle: {
-      scan: true,
     },
   },
 })

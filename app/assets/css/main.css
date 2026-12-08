@@ -1,2 +1,3 @@
+@import '@ui-sdk/core/layer.css';
 @import 'tailwindcss';
-@import '@nuxt/ui';
+@import '@ui-sdk/core/web.css' layer(components);

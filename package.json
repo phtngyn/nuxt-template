@@ -2,10 +2,10 @@
   "name": "nuxt",
   "type": "module",
   "private": true,
-  "packageManager": "pnpm@12.0.0-rc.5",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
-    "node": ">=24",
-    "pnpm": ">=11"
+    "node": ">=26",
+    "pnpm": ">=12"
   },
   "scripts": {
     "build": "nuxt build",
@@ -16,11 +16,15 @@
     "lint": "eslint . --fix",
     "typecheck": "nuxt typecheck"
   },
+  "dependencies": {
+    "@ui-sdk/core": "catalog:",
+    "@ui-sdk/vue": "catalog:"
+  },
   "devDependencies": {
     "@antfu/eslint-config": "catalog:",
     "@iconify-json/lucide": "catalog:",
     "@nuxt/eslint": "catalog:",
-    "@nuxt/ui": "catalog:",
+    "@tailwindcss/vite": "catalog:",
     "@vueuse/core": "catalog:",
     "@vueuse/nuxt": "catalog:",
     "eslint": "catalog:",
@@ -31,6 +35,7 @@
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
     "vue": "catalog:",
+    "vue-best-practices": "catalog:",
     "vue-router": "catalog:",
     "vue-tsc": "catalog:"
   },
